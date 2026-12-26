@@ -1,0 +1,27 @@
+{
+  "invoice_id": "INV-2026-101",
+  "issue_date": "2026-12-15",
+  "due_date": "2026-12-29",
+  "currency": "USD",
+  "sender": {
+    "name": "Alex Rivera Studio",
+    "email": "billing@alexrivera.example",
+    "address": "410 Mercer St, Suite 3B, Austin, TX 78701"
+  },
+  "client": {
+    "name": "Harborline SaaS Inc",
+    "email": "ap@harborline.example",
+    "address": "548 Market St, San Francisco, CA 94104"
+  },
+  "items": [
+    { "description": "API Performance Audit & Profiling", "qty": "16", "unit_price": "135.00" },
+    { "description": "Automated CI Benchmark Scripts", "qty": "8", "unit_price": "135.00" }
+  ],
+  "discount": "100.00",
+  "tax_rate_pct": "0",
+  "payment": {
+    "fiat": "ACH / Wire: Mercury Business (Routing 084106768, Acct 980045120031)",
+    "crypto": "USDT (TRC20): TQn9Y2khEsLJW1ChVWFMSMeRDow5KcbLSE"
+  },
+  "notes": "Net 14 days. Please include INV-2026-101 in the transfer memo."
+}
